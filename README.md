@@ -26,6 +26,14 @@ BYOK AI content translator for WordPress posts and pages. Translate content into
 | Auto-Translate Draft on Publish (Configurable Languages & Post Types) | — | ✅ |
 | Custom Brand Glossary (Protect Brand Terms & Fixed Translations) | — | ✅ |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub AI Content Translator WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Upload `forgehub-ai-translator` to `/wp-content/plugins/`.
