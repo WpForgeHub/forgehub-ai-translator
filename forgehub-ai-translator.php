@@ -37,8 +37,8 @@ if ( ! function_exists( 'wpfh_ait_fs' ) ) {
 			$fs_config = apply_filters(
 				'wpfh_ait_fs_config',
 				array(
-					'id'         => get_option( 'wpfh_ait_fs_id', '' ),
-					'public_key' => get_option( 'wpfh_ait_fs_public_key', '' ),
+					'id'         => get_option( 'wpfh_ait_fs_id', '46583' ),
+					'public_key' => get_option( 'wpfh_ait_fs_public_key', 'pk_25d3449da7bf68d4dc0c49484c60a' ),
 				)
 			);
 			$force_pro = defined( 'WPFH_AIT_FORCE_PRO' ) && WPFH_AIT_FORCE_PRO;
